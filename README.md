@@ -1,6 +1,5 @@
-erhten
-<!--------|---------|---------|------------------- Main Banner  ----------------------------------------------------------------->
 
+<!--------|---------|---------|------------------- Main Banner  ---------------------------------------------------------->
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&height=210&color=0:06B6D4,50:3B82F6,100:8B5CF6&text=IoT%20Home%20Automation&fontSize=52&desc=ESP32%20|%20Gas%20Detection%20|%20Smart%20Lock%20|%20Water%20Management&descSize=18&fontColor=FFFFFF&stroke=000000&strokeWidth=0&stroke=00000000&descAlignY=70" />
