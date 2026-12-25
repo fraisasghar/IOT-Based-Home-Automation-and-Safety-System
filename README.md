@@ -68,3 +68,32 @@ If this project helped you understand IoT-based home automation, give it a ⭐ *
 
 </div>
 
+## Quick Start
+
+### Hardware
+
+1. Clone the project and open `Project Code/5. IDE Code.cpp` in the Arduino IDE.
+2. Install the **Servo** library in **Sketch > Include Library > Manage Libraries** if it is not already installed.
+3. Connect the components according to `Project Documents/3. Circuit Schemetic of Proteus.pdf`:
+   - Servo motor on pin `6`
+   - Door button on pin `7`
+   - Buzzer on pin `2`
+   - LED on pin `13`
+   - DC water pump on pin `8`
+   - Ultrasonic sensor trigger/echo on pins `12/11`
+   - Gas-sensor/potentiometer signal on analog pin `A1`
+4. Select the appropriate Arduino board and COM port, compile the sketch, and upload it.
+5. Open the Serial Monitor at `9600` baud. Adjust the gas sensor or potentiometer to test the alarm, press the door button to toggle the lock, and observe pump and water-level behavior.
+
+### Proteus Simulation
+
+1. Open `Proteus File/0. Simulation.pdsprj`.
+2. If required, add the component libraries from `Libraries/` and component data from `IDX Files/`.
+3. Load `HEX Files/Arduino HEX file/sketch_apr30a.ino.hex` into the Arduino UNO in the simulation.
+4. Run the simulation and use the on-screen components to test the door lock, gas alarm, and water-pump controls.
+
+```bash
+git clone https://github.com/fraisasghar/IOT-Based-Home-Automation-and-Safety-System.git
+cd IOT-Based-Home-Automation-and-Safety-System
+```
+
